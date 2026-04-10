@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools >= 70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "GA"
+authors = [
+  { name="Your Name", email="your.email@berkeley.edu" },
+]
+description = "A Python library for variable selection using genetic algorithms"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scikit-learn"
+]
+license = "BSD-3-Clause"
+license-files = ["LICEN[CS]E*"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent"
+]
+dynamic = ["version"]
+
+[tool.setuptools]
+packages = ["GA"]
+
+[tool.setuptools.dynamic]
+version = {attr = "GA.__version__"}

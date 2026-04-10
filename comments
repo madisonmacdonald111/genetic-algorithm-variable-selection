@@ -1,0 +1,35 @@
+Grade: 93
+
+See results.txt for automated runs on four test datasets with default prediction method.
+
+Install and tests:
+
+Fine.
+75 seconds to run tests.
+
+Results on test datasets (see 'results.txt' file):
+
+Good for diabetes and test set 1.
+
+Fails to run with errors on one other dataset.
+
+Didn't do well in terms of feature selection on a sparse test case (39 predictors chosen when two are real).
+
+README:
+
+Excellent. Very nice investigation and discussion of how GA might sparsify and provide benefit even in methods that naturally do feature selection.
+
+In-depth explorations:
+
+Provides three methods. Good extended example exploration in README.
+
+Code (on quick read):
+
+Well-organized and easy to follow.
+
+Can't run example code as X and y don't exist.
+
+Tests:
+
+Good. I might have liked to see some more strict criteria for passing in the integration and real_data tests. But it is hard because it is stochastic.
+

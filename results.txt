@@ -1,0 +1,36 @@
+Performance on diabetes dataset. This set of best covariates is based on an exhaustive all subsets search using AIC as the fitness score (rather than CV-based prediction error), with the R^2 simply the in-sample R^2 (and therefore likely a bit too high) based on that set of predictors. Your predictor set might differ a bit and your CV R^2 might be a bit lower. For this task, if your time reaches into the 10s or 100s of seconds (when using a simple method like regression), that would be concerning.
+
+AIC-based best predictors (0-based indexing): 1,2,3,4,5,8 (sex+bmi+bp+s1+s2+s5)
+In-sample R^2: 0.515
+Selected predictors [1 2 3 4 5 8].
+Number of predictors 23.
+CV R2: 0.5030225171598085.
+Time taken: 2.6676025390625.
+
+
+======================
+Checking results on real dataset 1. Expecting roughly 5 predictors and roughly .75-.8 for CV R2.
+Selected predictors [ 2  3  5 10 12 13 14 17 19 23].
+Number of predictors 10.
+CV R2: 0.784.
+Time taken: 2.81 s.
+
+======================
+Checking results on real dataset 2. Expecting roughly 10 predictions and roughly .7 for CV R2 with
+linear regression and possibly roughly 5 predictors and CV R2 of .85 for nonlinear methods.
+`GA.select` failed to run.
+Cannot cast ufunc 'lstsq' input 0 from dtype('O') to dtype('float64') with casting rule 'same_kind'
+
+======================
+Checking results on null dataset. Expecting very few (ideally zero) predictors selected and CV R2 near 0.
+`GA.select` failed to run.
+Cannot cast ufunc 'lstsq' input 0 from dtype('O') to dtype('float64') with casting rule 'same_kind'
+
+======================
+Checking results on simulated sparse dataset (2 real predictors). Expecting CV R2 of roughly 0.03.
+Selected predictors [  1   8  10  14  16  18  21  23  26  29  31  34  37  44  45  49  52  54
+  56  57  58  63  64  66  68  72  73  82  83  84  85  94  95  96  97 104
+ 111 114 118].
+Number of predictors 39.
+CV R2: 0.018.
+Time taken: 144.46 s.
